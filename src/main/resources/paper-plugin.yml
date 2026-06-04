@@ -1,0 +1,10 @@
+name: BlueBlock
+description: $description
+version: '${version}'
+
+main: dev.faceless.BlueBlock
+api-version: '26.1.2'
+load: POSTWORLD
+
+authors: [Faceless]
+
